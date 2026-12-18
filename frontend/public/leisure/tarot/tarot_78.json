@@ -1,0 +1,782 @@
+[
+  {
+    "id": "major_00",
+    "name_zh": "愚者",
+    "name_en": "The Fool",
+    "symbol": "🌿",
+    "image_file": "00-The-Fool.webp",
+    "upright": "今天适合做一件没什么用、但会让你笑一下的小事。",
+    "reversed": "脑子暂时不想开工也没关系，先发呆充电吧。",
+    "hint": "换一条没走过的路散步，或者随便点开一段冷门短片。"
+  },
+  {
+    "id": "major_01",
+    "name_zh": "魔术师",
+    "name_en": "The Magician",
+    "symbol": "🪄",
+    "image_file": "01-The-Magician.webp",
+    "upright": "手边其实已经有一些能用的小东西了，先把注意力放到最顺手的那个工具上。",
+    "reversed": "点子很多但还没落下来，不用同时开始，挑最小的一步就够了。",
+    "hint": "把待办里最简单的一件事写下来，做完就划掉。"
+  },
+  {
+    "id": "major_02",
+    "name_zh": "女祭司",
+    "name_en": "The High Priestess",
+    "symbol": "🌙",
+    "image_file": "02-The-High-Priestess.webp",
+    "upright": "不用急着向外找答案，安静待一会儿，心里自己有数。",
+    "reversed": "思绪有点飘远了，喝口水把注意力拉回眼前。",
+    "hint": "关掉多余标签页，安静听一首纯音乐两分钟。"
+  },
+  {
+    "id": "major_03",
+    "name_zh": "皇后",
+    "name_en": "The Empress",
+    "symbol": "🌷",
+    "image_file": "03-The-Empress.webp",
+    "upright": "今天适合把自己照顾得松软一点，吃点喜欢的，让灵感慢慢冒出来。",
+    "reversed": "别把照顾所有人都算成自己的任务，你也值得被温柔对待。",
+    "hint": "给桌上添一杯温水或一小枝绿色，让眼前舒服一点。"
+  },
+  {
+    "id": "major_04",
+    "name_zh": "皇帝",
+    "name_en": "The Emperor",
+    "symbol": "🏛️",
+    "image_file": "04-The-Emperor.webp",
+    "upright": "给散着的事情定一个小边界，心里会立刻踏实不少。",
+    "reversed": "计划太紧会让人想逃，留一点可以临时改主意的余地。",
+    "hint": "只定接下来二十分钟做什么，不安排更远的事。"
+  },
+  {
+    "id": "major_05",
+    "name_zh": "教皇",
+    "name_en": "The Hierophant",
+    "symbol": "📜",
+    "image_file": "05-The-Hierophant.webp",
+    "upright": "熟悉的方法和靠谱的人都能给你一点参照，不必什么都自己摸索。",
+    "reversed": "别人的标准可以听听，但不用拿来给今天的自己打分。",
+    "hint": "翻一翻收藏夹里那篇一直想看的实用小文。"
+  },
+  {
+    "id": "major_06",
+    "name_zh": "恋人",
+    "name_en": "The Lovers",
+    "symbol": "💞",
+    "image_file": "06-The-Lovers.webp",
+    "upright": "此刻更值得在意的，是哪个选择让你觉得自在又像自己。",
+    "reversed": "两个念头来回拉扯时，先看看你真正舍不得的是什么。",
+    "hint": "把两个选项各写一句好坏，再看第一眼更想靠近哪个。"
+  },
+  {
+    "id": "major_07",
+    "name_zh": "战车",
+    "name_en": "The Chariot",
+    "symbol": "🛞",
+    "image_file": "07-The-Chariot.webp",
+    "upright": "方向感正在回来，只要挑一个小目标往前走，就已经在动了。",
+    "reversed": "先别催自己冲刺，把车头摆正比加速更重要。",
+    "hint": "起身走几步，再把接下来要做的一件小事放到手边。"
+  },
+  {
+    "id": "major_08",
+    "name_zh": "力量",
+    "name_en": "Strength",
+    "symbol": "🦁",
+    "image_file": "08-Strength.webp",
+    "upright": "温柔不等于没力气，慢慢来反而更能把这件事稳住。",
+    "reversed": "今天底气有点薄，不必硬撑，先做一件能让自己恢复的事。",
+    "hint": "放松肩膀，慢慢深呼吸三次，再决定下一件事。"
+  },
+  {
+    "id": "major_09",
+    "name_zh": "隐士",
+    "name_en": "The Hermit",
+    "symbol": "🏮",
+    "image_file": "09-The-Hermit.webp",
+    "upright": "安静一会儿挺好，把外面的声音关小，自己的答案会清楚些。",
+    "reversed": "独处太久容易把小事想大，可以找个轻松的人随便说两句。",
+    "hint": "把手机静音五分钟，看看窗外或整理一下思绪。"
+  },
+  {
+    "id": "major_10",
+    "name_zh": "命运之轮",
+    "name_en": "Wheel of Fortune",
+    "symbol": "🎡",
+    "image_file": "10-Wheel-of-Fortune.webp",
+    "upright": "事情正转到一个小拐点，顺着眼前的变化轻轻调整一下就好。",
+    "reversed": "计划被打乱也不一定全是坏事，先接住现在这一拍。",
+    "hint": "给今天最可能变化的一件事准备一个备选方案。"
+  },
+  {
+    "id": "major_11",
+    "name_zh": "正义",
+    "name_en": "Justice",
+    "symbol": "⚖️",
+    "image_file": "11-Justice.webp",
+    "upright": "把事实和情绪分开摆一摆，心里那杆秤会自然稳下来。",
+    "reversed": "觉得不太公平时，先别急着下结论，也听听自己真正介意的点。",
+    "hint": "写下一件让你纠结的事实，只写发生了什么，不加评价。"
+  },
+  {
+    "id": "major_12",
+    "name_zh": "倒吊人",
+    "name_en": "The Hanged Man",
+    "symbol": "🌗",
+    "image_file": "12-The-Hanged-Man.webp",
+    "upright": "换个角度看，卡住的地方也许正藏着一条新缝隙。",
+    "reversed": "等太久会让人心烦，可以给这段等待设个小小的截止点。",
+    "hint": "把正对着的问题，故意换一种好笑的说法。"
+  },
+  {
+    "id": "major_13",
+    "name_zh": "死神",
+    "name_en": "Death",
+    "symbol": "🦋",
+    "image_file": "13-Death.webp",
+    "upright": "结束一点旧习惯，并不是失去，而是在给新东西腾位置。",
+    "reversed": "明知不太合适却还舍不得也正常，先允许自己慢慢松手。",
+    "hint": "删掉一个不再需要的提醒，或清掉桌上一样废纸。"
+  },
+  {
+    "id": "major_14",
+    "name_zh": "节制",
+    "name_en": "Temperance",
+    "symbol": "🍵",
+    "image_file": "14-Temperance.webp",
+    "upright": "不用走极端，找到那个让你舒服的中间量，今天就会顺很多。",
+    "reversed": "有点失衡的时候别责备自己，稍微调一个生活小细节就行。",
+    "hint": "喝几口水、伸个懒腰，把节奏从急调回刚刚好。"
+  },
+  {
+    "id": "major_15",
+    "name_zh": "恶魔",
+    "name_en": "The Devil",
+    "symbol": "⛓️",
+    "image_file": "15-The-Devil.webp",
+    "upright": "有点放不下的小沉迷或小拖延很正常，先看见它，选择权就回来了。",
+    "reversed": "你已经开始松开那条绳子了，偶尔退回去一次也不算失败。",
+    "hint": "把最吸引注意力的小东西挪远十分钟，看看会发生什么。"
+  },
+  {
+    "id": "major_16",
+    "name_zh": "高塔",
+    "name_en": "The Tower",
+    "symbol": "🌩️",
+    "image_file": "16-The-Tower.webp",
+    "upright": "原以为稳稳当当的东西晃了一下，其实也是在帮你看清哪里需要重修。",
+    "reversed": "不必等到彻底崩掉才调整，今天先修补最松动的一小块。",
+    "hint": "检查一件让你隐隐不安的小事，只做一步最简单的处理。"
+  },
+  {
+    "id": "major_17",
+    "name_zh": "星星",
+    "name_en": "The Star",
+    "symbol": "✨",
+    "image_file": "17-The-Star.webp",
+    "upright": "哪怕只是喝杯好喝的，今天也藏着一点温柔的小亮光。",
+    "reversed": "稍微有点泄气也没关系，允许自己慢半拍恢复。",
+    "hint": "拍一张窗外的光影或桌角小物件，留作今天的小纪念。"
+  },
+  {
+    "id": "major_18",
+    "name_zh": "月亮",
+    "name_en": "The Moon",
+    "symbol": "🌕",
+    "image_file": "18-The-Moon.webp",
+    "upright": "情绪像雾一样的时候，不用急着找答案，先分清想象和眼前的事实。",
+    "reversed": "雾正在慢慢散开，把猜测写下来，会发现没那么吓人。",
+    "hint": "关掉昏暗的屏幕，到亮一点的地方待两分钟。"
+  },
+  {
+    "id": "major_19",
+    "name_zh": "太阳",
+    "name_en": "The Sun",
+    "symbol": "🌻",
+    "image_file": "19-The-Sun.webp",
+    "upright": "今天有一点简单直接的快乐可用，别急着把它想复杂。",
+    "reversed": "开心来得慢一点也没关系，小的轻松也算数。",
+    "hint": "把窗帘拉开，或者吃一样颜色明亮的水果。"
+  },
+  {
+    "id": "major_20",
+    "name_zh": "审判",
+    "name_en": "Judgement",
+    "symbol": "🎺",
+    "image_file": "20-Judgement.webp",
+    "upright": "心里那声“该动一动了”值得听一听，不必隆重，回应它就好。",
+    "reversed": "先别拿过去给现在下结论，你随时可以重新选一次。",
+    "hint": "给一件拖着的小事一个温柔的新开始，比如只打开文件。"
+  },
+  {
+    "id": "major_21",
+    "name_zh": "世界",
+    "name_en": "The World",
+    "symbol": "🌍",
+    "image_file": "21-The-World.webp",
+    "upright": "一小段路走到这里已经挺完整了，给自己一个小小的完成感。",
+    "reversed": "还有一点尾巴没收好也没关系，不完美同样可以告一段落。",
+    "hint": "给今天完成的一件事说声“辛苦了”，再伸个懒腰。"
+  },
+  {
+    "id": "wands_01",
+    "name_zh": "权杖王牌",
+    "name_en": "Ace of Wands",
+    "symbol": "🪵",
+    "image_file": "22-Wands-Ace.webp",
+    "upright": "一点新念头正在冒头，不用等它长成大树，先给它一点空气。",
+    "reversed": "火苗有点小，不代表方向不对，先放过需要立刻燃起来的压力。",
+    "hint": "记下一个刚冒出来的小想法，不急着做计划。"
+  },
+  {
+    "id": "wands_02",
+    "name_zh": "权杖二",
+    "name_en": "Two of Wands",
+    "symbol": "🧭",
+    "image_file": "23-Wands-Two.webp",
+    "upright": "面前有两条路时，先比较哪条让你更想试，而不是哪条更体面。",
+    "reversed": "迟迟选不下也没关系，先收集一个能让选择变清楚的小信息。",
+    "hint": "给两个选项各找一个小优点，只花三分钟。"
+  },
+  {
+    "id": "wands_03",
+    "name_zh": "权杖三",
+    "name_en": "Three of Wands",
+    "symbol": "🌤️",
+    "image_file": "24-Wands-Three.webp",
+    "upright": "有点想折腾点新花样了，哪怕只是换个坐姿或歌单。",
+    "reversed": "眼下先别急着铺太大摊子，把手头这十分钟过舒服。",
+    "hint": "顺手整理一下桌面一个小角落，清爽一点。"
+  },
+  {
+    "id": "wands_04",
+    "name_zh": "权杖四",
+    "name_en": "Four of Wands",
+    "symbol": "🎊",
+    "image_file": "25-Wands-Four.webp",
+    "upright": "一个小成果值得开心，也适合让心情稳一稳再出发。",
+    "reversed": "庆祝被推迟了也没关系，别只盯着还没完成的部分。",
+    "hint": "给最近做成的一件小事点个赞，哪怕只是按时起床。"
+  },
+  {
+    "id": "wands_05",
+    "name_zh": "权杖五",
+    "name_en": "Five of Wands",
+    "symbol": "🔥",
+    "image_file": "26-Wands-Five.webp",
+    "upright": "几个人各有想法时，不必马上争输赢，先把声音都放平一点。",
+    "reversed": "避开一次小摩擦不是懦弱，先让自己从烦躁里退半步。",
+    "hint": "如果刚有点上头，先把想说的话打出来，不急着发。"
+  },
+  {
+    "id": "wands_06",
+    "name_zh": "权杖六",
+    "name_en": "Six of Wands",
+    "symbol": "🏅",
+    "image_file": "27-Wands-Six.webp",
+    "upright": "一点小小的被看见感正在路上，做了努力就大方收下它。",
+    "reversed": "暂时没得到回应，不等于你的用心没有价值。",
+    "hint": "给自己一项小小仪式感，换首歌或摆正杯子。"
+  },
+  {
+    "id": "wands_07",
+    "name_zh": "权杖七",
+    "name_en": "Seven of Wands",
+    "symbol": "🛡️",
+    "image_file": "28-Wands-Seven.webp",
+    "upright": "牌面有点多，反而适合先守住你最想保护的那一件事。",
+    "reversed": "担心别人超过自己会消耗很多力气，把目光拉回脚下就好。",
+    "hint": "把要做的事只留前三件，其余先放到明天。"
+  },
+  {
+    "id": "wands_08",
+    "name_zh": "权杖八",
+    "name_en": "Eight of Wands",
+    "symbol": "🏹",
+    "image_file": "29-Wands-Eight.webp",
+    "upright": "消息和事情来得快，挑重点回应，剩下的可以慢一点再处理。",
+    "reversed": "有点应接不暇时，先关掉几个并不着急的入口。",
+    "hint": "把手机通知静音十分钟，专心喝完一杯水。"
+  },
+  {
+    "id": "wands_09",
+    "name_zh": "权杖九",
+    "name_en": "Nine of Wands",
+    "symbol": "🩹",
+    "image_file": "30-Wands-Nine.webp",
+    "upright": "走了不少路，别只急着往前，也回头看看自己已经扛过什么。",
+    "reversed": "有点累的时候不必继续扮演很能撑，停一下也算进度。",
+    "hint": "起来活动一下肩膀，把最紧绷的地方放松几秒。"
+  },
+  {
+    "id": "wands_10",
+    "name_zh": "权杖十",
+    "name_en": "Ten of Wands",
+    "symbol": "🪵",
+    "image_file": "31-Wands-Ten.webp",
+    "upright": "事情堆得有点满，一件件卸下来比咬牙全抱着更省力。",
+    "reversed": "真的太忙时，先放下最不重要的一件，天不会塌。",
+    "hint": "从任务堆里划掉一件可以不做的小事。"
+  },
+  {
+    "id": "wands_page",
+    "name_zh": "权杖侍从",
+    "name_en": "Page of Wands",
+    "symbol": "🌱",
+    "image_file": "32-Wands-Page.webp",
+    "upright": "好奇心是个好向导，试着用新手的心情碰一碰新鲜东西。",
+    "reversed": "三分钟热度也不必羞耻，至少说明你对什么有过兴趣。",
+    "hint": "打开一个你好奇但不熟悉的小知识页面，只看一分钟。"
+  },
+  {
+    "id": "wands_knight",
+    "name_zh": "权杖骑士",
+    "name_en": "Knight of Wands",
+    "symbol": "🐎",
+    "image_file": "33-Wands-Knight.webp",
+    "upright": "有股想立刻出发的劲，先为它挑个不大不小的落脚点。",
+    "reversed": "冲得太快容易漏掉细节，把速度放慢半格刚刚好。",
+    "hint": "想做一件冲动的小事之前，先给自己十秒钟。"
+  },
+  {
+    "id": "wands_queen",
+    "name_zh": "权杖王后",
+    "name_en": "Queen of Wands",
+    "symbol": "🌻",
+    "image_file": "34-Wands-Queen.webp",
+    "upright": "自带一点明亮的气场，今天可以自信地表达你的喜欢。",
+    "reversed": "偶尔没状态也很正常，不必每天早上都充满能量。",
+    "hint": "夸一句今天让自己觉得不错的地方。"
+  },
+  {
+    "id": "wands_king",
+    "name_zh": "权杖国王",
+    "name_en": "King of Wands",
+    "symbol": "👑",
+    "image_file": "35-Wands-King.webp",
+    "upright": "你比自己以为的更有主见，抓大方向，小细节可以松一点。",
+    "reversed": "想掌控所有变化会很累，分清哪些事真的需要你决定。",
+    "hint": "只决定一件最值得你拍板的事。"
+  },
+  {
+    "id": "cups_01",
+    "name_zh": "圣杯王牌",
+    "name_en": "Ace of Cups",
+    "symbol": "🥛",
+    "image_file": "36-Cups-Ace.webp",
+    "upright": "一种柔软的感受正在打开，允许自己被一杯热饮、一个念头轻轻碰到。",
+    "reversed": "心里有点满或有点堵时，先不用急着解释，找个安静角落缓一缓。",
+    "hint": "倒一杯喜欢的饮品，认真尝第一口。"
+  },
+  {
+    "id": "cups_02",
+    "name_zh": "圣杯二",
+    "name_en": "Two of Cups",
+    "symbol": "🥂",
+    "image_file": "37-Cups-Two.webp",
+    "upright": "也许正好有人也在想着你，或者等一句随便聊聊。",
+    "reversed": "如果暂时没人懂也没关系，先好好陪陪自己。",
+    "hint": "给某个熟人发个可爱表情包，或者给自己泡杯热饮。"
+  },
+  {
+    "id": "cups_03",
+    "name_zh": "圣杯三",
+    "name_en": "Three of Cups",
+    "symbol": "🥳",
+    "image_file": "38-Cups-Three.webp",
+    "upright": "适合和喜欢的人轻松待一会儿，不必安排得很正式。",
+    "reversed": "暂时各忙各的也没关系，一句简单的问候就够。",
+    "hint": "给一个让你放松的人发个表情或分享一件小事。"
+  },
+  {
+    "id": "cups_04",
+    "name_zh": "圣杯四",
+    "name_en": "Four of Cups",
+    "symbol": "☁️",
+    "image_file": "39-Cups-Four.webp",
+    "upright": "眼前有点提不起劲，可以看看是不是已经拥有的东西被忽略了。",
+    "reversed": "开始觉得无聊，正好是给日常加一点小变化的信号。",
+    "hint": "把今天反复使用的某个小物件换个位置。"
+  },
+  {
+    "id": "cups_05",
+    "name_zh": "圣杯五",
+    "name_en": "Five of Cups",
+    "symbol": "🌧️",
+    "image_file": "40-Cups-Five.webp",
+    "upright": "有点可惜、有点失落都值得被看见，别急着说“这没什么”。",
+    "reversed": "情绪走到低处时，先找一点点可依靠的东西，不用马上振作。",
+    "hint": "给难过留两分钟，再摸摸身边让你安心的物件。"
+  },
+  {
+    "id": "cups_06",
+    "name_zh": "圣杯六",
+    "name_en": "Six of Cups",
+    "symbol": "🍬",
+    "image_file": "41-Cups-Six.webp",
+    "upright": "熟悉的人和旧时光能带来一点甜，想起谁就轻轻想一下。",
+    "reversed": "过去很暖，但不必拿它和今天处处比较。",
+    "hint": "翻一张老照片，或者回忆一件让你笑过的旧事。"
+  },
+  {
+    "id": "cups_07",
+    "name_zh": "圣杯七",
+    "name_en": "Seven of Cups",
+    "symbol": "🫧",
+    "image_file": "42-Cups-Seven.webp",
+    "upright": "选择很多时容易挑花眼，先问自己现在最想要哪一种感觉。",
+    "reversed": "看起来都不错却都不心动，也许只是需要再等等。",
+    "hint": "从眼前的小愿望里，只选一个最容易满足的。"
+  },
+  {
+    "id": "cups_08",
+    "name_zh": "圣杯八",
+    "name_en": "Eight of Cups",
+    "symbol": "🚶",
+    "image_file": "43-Cups-Eight.webp",
+    "upright": "不用一直往更远的地方找，眼前这几件小事已经值得多看一会。",
+    "reversed": "总觉得少了点什么时，可能不是拥有得不够，而是走得太快。",
+    "hint": "慢下来看看桌面或窗外，找一样之前没注意到的细节。"
+  },
+  {
+    "id": "cups_09",
+    "name_zh": "圣杯九",
+    "name_en": "Nine of Cups",
+    "symbol": "🍰",
+    "image_file": "44-Cups-Nine.webp",
+    "upright": "一点小满足就在手边，今天可以对自己大方又不费力。",
+    "reversed": "快乐如果还没满格也没关系，先收下七分就好。",
+    "hint": "给自己安排一口甜、一阵风或一首喜欢的歌。"
+  },
+  {
+    "id": "cups_10",
+    "name_zh": "圣杯十",
+    "name_en": "Ten of Cups",
+    "symbol": "🏡",
+    "image_file": "45-Cups-Ten.webp",
+    "upright": "舒服的关系像一张柔软的沙发，今天适合把心放得安稳一点。",
+    "reversed": "家里或关系里有点小疙瘩时，轻轻说出来比闷着省力。",
+    "hint": "和身边的人说一句谢谢，或给房间开一会儿窗。"
+  },
+  {
+    "id": "cups_page",
+    "name_zh": "圣杯侍从",
+    "name_en": "Page of Cups",
+    "symbol": "🐟",
+    "image_file": "46-Cups-Page.webp",
+    "upright": "一个小灵感像气泡浮上来，可以把它当作一场温和的邀请。",
+    "reversed": "想法有点飘时，不必逼它立刻变成成果，先记下来。",
+    "hint": "用一句话记下刚冒出的感受或灵感。"
+  },
+  {
+    "id": "cups_knight",
+    "name_zh": "圣杯骑士",
+    "name_en": "Knight of Cups",
+    "symbol": "💌",
+    "image_file": "47-Cups-Knight.webp",
+    "upright": "跟着感觉走的时候，也记得给自己留一点刹车和余地。",
+    "reversed": "情绪上来得快时，先别急着做决定，让它过一会儿。",
+    "hint": "想发一段情绪化文字前，先放进草稿两分钟。"
+  },
+  {
+    "id": "cups_queen",
+    "name_zh": "圣杯王后",
+    "name_en": "Queen of Cups",
+    "symbol": "🫶",
+    "image_file": "48-Cups-Queen.webp",
+    "upright": "共情力很细腻，今天也记得把一点温柔留给自己。",
+    "reversed": "太容易感受到别人的情绪时，先问问哪个才是自己的。",
+    "hint": "为自己做一件很小的贴心事，像照顾好朋友那样。"
+  },
+  {
+    "id": "cups_king",
+    "name_zh": "圣杯国王",
+    "name_en": "King of Cups",
+    "symbol": "🌊",
+    "image_file": "49-Cups-King.webp",
+    "upright": "情绪稳稳当当的时候，人也更能包容眼前的小风浪。",
+    "reversed": "表面平静不代表什么都得自己消化，找个信任的人说说也可以。",
+    "hint": "用一句不费劲的话，说出此刻真实的心情。"
+  },
+  {
+    "id": "swords_01",
+    "name_zh": "宝剑王牌",
+    "name_en": "Ace of Swords",
+    "symbol": "🗡️",
+    "image_file": "50-Swords-Ace.webp",
+    "upright": "脑子突然清亮了一下，适合抓住那个最直接的念头。",
+    "reversed": "想法有点乱也没关系，先把它们从脑子里请到纸上。",
+    "hint": "用三行字写下眼前最需要想清楚的一件事。"
+  },
+  {
+    "id": "swords_02",
+    "name_zh": "宝剑二",
+    "name_en": "Two of Swords",
+    "symbol": "🙈",
+    "image_file": "51-Swords-Two.webp",
+    "upright": "两个念头僵持时，不妨先承认你还没准备好，不必马上选。",
+    "reversed": "拖延太久会让心里更紧，可以先做一个很小、可撤回的尝试。",
+    "hint": "给纠结的问题设一个十分钟后再想的小闹钟。"
+  },
+  {
+    "id": "swords_03",
+    "name_zh": "宝剑三",
+    "name_en": "Three of Swords",
+    "symbol": "💔",
+    "image_file": "52-Swords-Three.webp",
+    "upright": "有些难过或刺痛需要被承认，关掉它并不会让它更快好。",
+    "reversed": "开始愿意原谅自己或别人一点点了，不用一下走很远。",
+    "hint": "把最扎心的一句话改成更温柔、也真实一点的版本。"
+  },
+  {
+    "id": "swords_04",
+    "name_zh": "宝剑四",
+    "name_en": "Four of Swords",
+    "symbol": "🛌",
+    "image_file": "53-Swords-Four.webp",
+    "upright": "休息不是偷懒，是让脑袋重新有余地呼吸。",
+    "reversed": "明明想歇却停不下来时，给自己安排一个真正的空白段。",
+    "hint": "躺平或靠一会儿，什么也不完成地待三分钟。"
+  },
+  {
+    "id": "swords_05",
+    "name_zh": "宝剑五",
+    "name_en": "Five of Swords",
+    "symbol": "🌬️",
+    "image_file": "54-Swords-Five.webp",
+    "upright": "争赢一句话不一定让心里舒服，先看看自己真正想表达什么。",
+    "reversed": "想停止一场消耗时，退出并不等于认输。",
+    "hint": "如果正陷在小争执里，先暂停，去喝口水。"
+  },
+  {
+    "id": "swords_06",
+    "name_zh": "宝剑六",
+    "name_en": "Six of Swords",
+    "symbol": "🛶",
+    "image_file": "55-Swords-Six.webp",
+    "upright": "慢慢离开吵闹的地方，往更安静一点的方向走走。",
+    "reversed": "暂时离不开旧环境时，至少给自己留一个能喘气的小角落。",
+    "hint": "换到另一个位置坐几分钟，或听一段安静的声音。"
+  },
+  {
+    "id": "swords_07",
+    "name_zh": "宝剑七",
+    "name_en": "Seven of Swords",
+    "symbol": "🦊",
+    "image_file": "56-Swords-Seven.webp",
+    "upright": "小聪明偶尔也会把自己绕进去，坦白一点反而更轻。",
+    "reversed": "开始看穿某个小心思时，别急着审判，轻轻调整就好。",
+    "hint": "把一件想绕过去的事，用一句话诚实地说给自己听。"
+  },
+  {
+    "id": "swords_08",
+    "name_zh": "宝剑八",
+    "name_en": "Eight of Swords",
+    "symbol": "🪢",
+    "image_file": "57-Swords-Eight.webp",
+    "upright": "眼前看着受限，但也许还有一些没被注意到的选择。",
+    "reversed": "束缚感松了一点，试着迈出不必太勇敢的一小步。",
+    "hint": "列出一个“我其实可以做”的微小选择。"
+  },
+  {
+    "id": "swords_09",
+    "name_zh": "宝剑九",
+    "name_en": "Nine of Swords",
+    "symbol": "🌃",
+    "image_file": "58-Swords-Nine.webp",
+    "upright": "脑子转得太勤会变成小剧场，今晚可以早点让它收工。",
+    "reversed": "担心的事比现实更密时，把最坏想象写下来看看。",
+    "hint": "睡前把脑子里转的事写三行，然后合上本子。"
+  },
+  {
+    "id": "swords_10",
+    "name_zh": "宝剑十",
+    "name_en": "Ten of Swords",
+    "symbol": "🌅",
+    "image_file": "59-Swords-Ten.webp",
+    "upright": "一件事终于到尾声了，累就累一点，准备收尾比继续扛更重要。",
+    "reversed": "已经在慢慢松开最重的那根线，不必一口气全放下。",
+    "hint": "结束一个拖了很久的小任务，哪怕只是关掉相关页面。"
+  },
+  {
+    "id": "swords_page",
+    "name_zh": "宝剑侍从",
+    "name_en": "Page of Swords",
+    "symbol": "🔎",
+    "image_file": "60-Swords-Page.webp",
+    "upright": "保持好奇，也多问一句“真的是这样吗”，会发现新角度。",
+    "reversed": "消息太多时，先别急着下判断，留一点事情还没看清的余地。",
+    "hint": "看到一条容易上头的信息，先停三秒再决定要不要回应。"
+  },
+  {
+    "id": "swords_knight",
+    "name_zh": "宝剑骑士",
+    "name_en": "Knight of Swords",
+    "symbol": "⚡",
+    "image_file": "61-Swords-Knight.webp",
+    "upright": "脑子跑得很快，记得把尖锐的话在心里过一遍再出门。",
+    "reversed": "想立刻反驳时，慢半拍往往更能说出你真正想说的话。",
+    "hint": "把一句冲口而出的话，换成“我现在的感受是……”。"
+  },
+  {
+    "id": "swords_queen",
+    "name_zh": "宝剑王后",
+    "name_en": "Queen of Swords",
+    "symbol": "🪶",
+    "image_file": "62-Swords-Queen.webp",
+    "upright": "清醒和温柔可以同时存在，今天适合认真地听，也诚实地想。",
+    "reversed": "过于替所有事操心会让头脑发紧，先只管眼前这一件。",
+    "hint": "分清一件事里你能控制和不能控制的部分。"
+  },
+  {
+    "id": "swords_king",
+    "name_zh": "宝剑国王",
+    "name_en": "King of Swords",
+    "symbol": "🧊",
+    "image_file": "63-Swords-King.webp",
+    "upright": "换个更大的视角看，小插曲就没那么占地方了。",
+    "reversed": "别让“我应该很理性”变成新的压力，想不清时也可以先休息。",
+    "hint": "问自己一句：一周后，我还会在意这件事吗？"
+  },
+  {
+    "id": "pentacles_01",
+    "name_zh": "星币王牌",
+    "name_en": "Ace of Pentacles",
+    "symbol": "🪙",
+    "image_file": "64-Pentacles-Ace.webp",
+    "upright": "一个实在的小机会可以开始发芽，先给它一个能看见的小起点。",
+    "reversed": "种子还没冒头不代表白费，先把土松一松、水浇一点。",
+    "hint": "为一件事准备一个最小也最具体的开始。"
+  },
+  {
+    "id": "pentacles_02",
+    "name_zh": "星币二",
+    "name_en": "Two of Pentacles",
+    "symbol": "🪀",
+    "image_file": "65-Pentacles-Two.webp",
+    "upright": "在几件日常之间来回切换时，试着留一点弹性，不必样样完美。",
+    "reversed": "顾不过来很正常，把节奏调到不手忙脚乱就好。",
+    "hint": "把眼前两件事排个先后，只照顾第一件。"
+  },
+  {
+    "id": "pentacles_03",
+    "name_zh": "星币三",
+    "name_en": "Three of Pentacles",
+    "symbol": "🧱",
+    "image_file": "66-Pentacles-Three.webp",
+    "upright": "有人一起做事时，彼此的分工和一句认可都很重要。",
+    "reversed": "各做各的时也别闷头硬扛，问一句或说一句都能省力。",
+    "hint": "向一起做事的人确认一个小细节，或说声谢谢。"
+  },
+  {
+    "id": "pentacles_04",
+    "name_zh": "星币四",
+    "name_en": "Four of Pentacles",
+    "symbol": "🧸",
+    "image_file": "67-Pentacles-Four.webp",
+    "upright": "窝在舒服的地方待着挺好的，不用硬逼自己社交或输出。",
+    "reversed": "抓得太紧反而累，偶尔松开一点也丢不了什么。",
+    "hint": "挑一件最舒服的衣服或抱枕抱着待一会儿。"
+  },
+  {
+    "id": "pentacles_05",
+    "name_zh": "星币五",
+    "name_en": "Five of Pentacles",
+    "symbol": "🏚️",
+    "image_file": "68-Pentacles-Five.webp",
+    "upright": "暂时觉得有点匮乏或孤单时，别一个人站在冷风里，身边也许有小门没敲。",
+    "reversed": "愿意开口求助一点点，事情就会比想象中松动。",
+    "hint": "看看有没有一个能帮你省五分钟的小帮手或小工具。"
+  },
+  {
+    "id": "pentacles_06",
+    "name_zh": "星币六",
+    "name_en": "Six of Pentacles",
+    "symbol": "🤲",
+    "image_file": "69-Pentacles-Six.webp",
+    "upright": "一点公平的分享会让关系变轻，给出去和接过来都自然些。",
+    "reversed": "如果总觉得自己付出更多，试着把需要说明白一点。",
+    "hint": "和身边的人交换一件小事：一个帮忙或一个零食。"
+  },
+  {
+    "id": "pentacles_07",
+    "name_zh": "星币七",
+    "name_en": "Seven of Pentacles",
+    "symbol": "🌿",
+    "image_file": "70-Pentacles-Seven.webp",
+    "upright": "慢慢投入的事情需要时间，今天只看看进度，不必急着验收。",
+    "reversed": "开始怀疑值不值得时，先分辨是累了，还是方向真的要调。",
+    "hint": "给自己正在坚持的事记一笔进度，只记事实。"
+  },
+  {
+    "id": "pentacles_08",
+    "name_zh": "星币八",
+    "name_en": "Eight of Pentacles",
+    "symbol": "🔨",
+    "image_file": "71-Pentacles-Eight.webp",
+    "upright": "重复的小练习正在悄悄累成能力，今天做好手边这一遍就够了。",
+    "reversed": "有点枯燥或卡住时，不一定要更用力，可以换个小方法。",
+    "hint": "把正在练的事拆成一轮，只完成这一轮。"
+  },
+  {
+    "id": "pentacles_09",
+    "name_zh": "星币九",
+    "name_en": "Nine of Pentacles",
+    "symbol": "🪴",
+    "image_file": "72-Pentacles-Nine.webp",
+    "upright": "一个人也能把日子过得有滋有味，看看你已经养出的那份从容。",
+    "reversed": "想更独立却有点累时，偶尔依靠别人并不影响你能干。",
+    "hint": "用五分钟布置一个让自己舒服的小角落。"
+  },
+  {
+    "id": "pentacles_10",
+    "name_zh": "星币十",
+    "name_en": "Ten of Pentacles",
+    "symbol": "🏠",
+    "image_file": "73-Pentacles-Ten.webp",
+    "upright": "稳稳的日常不是无聊，是很多小选择慢慢搭起来的安全感。",
+    "reversed": "家里或计划里有一点要调整的地方，先动最小的一块就好。",
+    "hint": "整理一个每天都会看到的小地方，让它更顺手。"
+  },
+  {
+    "id": "pentacles_page",
+    "name_zh": "星币侍从",
+    "name_en": "Page of Pentacles",
+    "symbol": "📗",
+    "image_file": "74-Pentacles-Page.webp",
+    "upright": "适合学一点实用的小东西，边玩边试比背得完美更重要。",
+    "reversed": "分心或起步慢都没关系，先挑一个最想弄懂的点。",
+    "hint": "学一个小技巧，并马上用一次。"
+  },
+  {
+    "id": "pentacles_knight",
+    "name_zh": "星币骑士",
+    "name_en": "Knight of Pentacles",
+    "symbol": "🐢",
+    "image_file": "75-Pentacles-Knight.webp",
+    "upright": "一步一步来最踏实，今天做好的小事会在以后接上力。",
+    "reversed": "进度慢时别急着骂自己，看看是不是需要换一种更合适的节奏。",
+    "hint": "把一件大事拆成今天能完成的三分钟版本。"
+  },
+  {
+    "id": "pentacles_queen",
+    "name_zh": "星币王后",
+    "name_en": "Queen of Pentacles",
+    "symbol": "🧺",
+    "image_file": "76-Pentacles-Queen.webp",
+    "upright": "把生活照顾得舒服，是一种很安静的能力。",
+    "reversed": "别只顾着让所有人妥帖，也问问自己真正需要什么。",
+    "hint": "给自己准备一样让身体舒服的小东西，比如靠垫或热饮。"
+  },
+  {
+    "id": "pentacles_king",
+    "name_zh": "星币国王",
+    "name_en": "King of Pentacles",
+    "symbol": "💎",
+    "image_file": "77-Pentacles-King.webp",
+    "upright": "你已经有一些能把事情稳住的资源，慢慢盘点，不必炫耀。",
+    "reversed": "担心失去掌控时，先回到眼前这一亩三分地。",
+    "hint": "确认一件你已经有把握做好的事，用它带出一点踏实感。"
+  }
+]

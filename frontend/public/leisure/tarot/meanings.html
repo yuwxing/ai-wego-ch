@@ -1,0 +1,1174 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#2a2052" />
+  <meta name="description" content="78 张塔罗牌基础牌义速查：22 张大阿尔卡纳正位 / 逆位关键词，以及小阿尔卡纳的花色、数字、宫廷牌规律。" />
+  <link rel="icon" href="./assets/home/logo.svg" />
+  <title>牌面解读 · 78张塔罗牌基础牌义速查 | 午后发呆塔罗</title>
+  <style>
+    :root {
+      --ink-main: #3b2a6e;
+      --ink-body: #463c63;
+      --ink-muted: #867a9c;
+      --gold: #c9a15f;
+      --gold-soft: rgba(203, 166, 108, 0.42);
+      --cream: #fffbf5;
+      --purple: #5b49b5;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      min-height: 100vh;
+      padding-bottom: 44px;
+      color: var(--ink-body);
+      font-family: "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+      line-height: 1.6;
+      background-color: #2a2052;
+      background-image:
+        radial-gradient(circle at 76% 2%, rgba(160, 146, 231, 0.5), transparent 34%),
+        radial-gradient(circle at 12% 4%, rgba(86, 76, 164, 0.66), transparent 38%),
+        radial-gradient(ellipse 70% 38% at 86% 90%, rgba(190, 155, 236, 0.34), transparent 70%),
+        linear-gradient(170deg, #1b1434 0%, #2a2052 34%, #443571 68%, #7d6aa9 100%);
+      background-attachment: fixed;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    .m-topbar {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      border-bottom: 1px solid rgba(226, 194, 125, 0.24);
+      background: rgba(23, 17, 46, 0.78);
+      backdrop-filter: blur(12px);
+    }
+
+    .m-topbar-inner {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      width: min(100%, 1220px);
+      margin: 0 auto;
+      padding: 10px clamp(14px, 3vw, 26px);
+    }
+
+    .m-brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+    }
+
+    .m-brand img {
+      width: 38px;
+      height: 38px;
+    }
+
+    .m-brand strong {
+      display: block;
+      color: #f6e0a8;
+      font-family: "Songti SC", "STSong", "Noto Serif SC", "SimSun", serif;
+      font-size: 1.05rem;
+      letter-spacing: 0.1em;
+      line-height: 1.2;
+      white-space: nowrap;
+    }
+
+    .m-brand span {
+      display: block;
+      color: rgba(240, 220, 170, 0.72);
+      font-size: 0.66rem;
+      letter-spacing: 0.14em;
+    }
+
+    .m-nav {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-left: auto;
+    }
+
+    .m-nav a {
+      padding: 8px 14px;
+      border-radius: 999px;
+      color: #e9dcff;
+      font-size: 0.84rem;
+      text-decoration: none;
+      white-space: nowrap;
+      transition: background 160ms ease, color 160ms ease;
+    }
+
+    .m-nav a:hover {
+      background: rgba(255, 255, 255, 0.1);
+      color: #fff;
+    }
+
+    .m-nav a.m-nav-cta {
+      color: #fff;
+      background: linear-gradient(180deg, #928be8, #6a5cc0);
+      box-shadow: 0 8px 18px rgba(20, 12, 48, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.35);
+      font-weight: 600;
+    }
+
+    .m-nav a.m-nav-cta:hover {
+      filter: brightness(1.07);
+    }
+
+    .m-hero {
+      width: min(100%, 1220px);
+      margin: 0 auto;
+      padding: clamp(34px, 5vw, 62px) clamp(16px, 3vw, 26px) clamp(10px, 1.6vw, 18px);
+      color: #f7edda;
+      text-align: center;
+    }
+
+    .m-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 18px;
+      border: 1px solid rgba(226, 194, 125, 0.55);
+      border-radius: 999px;
+      color: #f0d795;
+      background: rgba(24, 16, 46, 0.42);
+      font-size: 0.78rem;
+      letter-spacing: 0.16em;
+    }
+
+    .m-hero h1 {
+      margin-top: 16px;
+      color: #fff2cf;
+      font-family: "Songti SC", "STSong", "Noto Serif SC", "SimSun", serif;
+      font-size: clamp(1.85rem, 4.6vw, 3rem);
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      line-height: 1.3;
+      text-shadow: 0 4px 22px rgba(12, 7, 24, 0.42);
+    }
+
+    .m-hero h1 em {
+      color: #eccb82;
+      font-style: normal;
+    }
+
+    .m-hero p {
+      max-width: 40em;
+      margin: 12px auto 0;
+      color: #d9c9ec;
+      font-size: clamp(0.86rem, 1.3vw, 0.98rem);
+      line-height: 1.85;
+    }
+
+    .m-hero-chips {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+      margin-top: 18px;
+    }
+
+    .m-hero-chips a {
+      padding: 7px 16px;
+      border: 1px solid rgba(226, 194, 125, 0.36);
+      border-radius: 999px;
+      color: #f3e4c2;
+      background: rgba(255, 255, 255, 0.08);
+      font-size: 0.8rem;
+      text-decoration: none;
+      transition: background 160ms ease, transform 160ms ease;
+    }
+
+    .m-hero-chips a:hover {
+      background: rgba(255, 255, 255, 0.16);
+      transform: translateY(-1px);
+    }
+
+    .m-main {
+      display: grid;
+      gap: clamp(18px, 2.6vw, 28px);
+      width: min(100%, 1220px);
+      margin: 0 auto;
+      padding: clamp(14px, 2.6vw, 26px) clamp(14px, 3vw, 26px) 0;
+    }
+
+    .m-panel {
+      padding: clamp(18px, 3vw, 34px);
+      border: 1.5px solid rgba(216, 178, 110, 0.85);
+      border-radius: 28px;
+      background:
+        radial-gradient(circle at 92% 4%, rgba(230, 204, 165, 0.3), transparent 28%),
+        linear-gradient(160deg, #fffbf5 0%, #f8efe2 58%, #f2e6d8 100%);
+      box-shadow:
+        0 26px 60px rgba(16, 9, 36, 0.38),
+        inset 0 1px 0 rgba(255, 255, 255, 0.95);
+      scroll-margin-top: 76px;
+    }
+
+    .m-section-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 10px 14px;
+      margin-bottom: 14px;
+    }
+
+    .m-section-head h2 {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--ink-main);
+      font-family: "Songti SC", "STSong", "Noto Serif SC", "SimSun", serif;
+      font-size: clamp(1.45rem, 2.8vw, 2rem);
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      line-height: 1.3;
+    }
+
+    .m-section-head h2::before {
+      color: #c9974d;
+      font-size: 0.7em;
+      content: "✦";
+    }
+
+    .m-count {
+      padding: 3px 12px;
+      border-radius: 999px;
+      color: #7c5a2a;
+      background: rgba(201, 161, 95, 0.16);
+      border: 1px solid rgba(201, 161, 95, 0.4);
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+    }
+
+    .m-lead {
+      margin-bottom: 16px;
+      color: #6f6489;
+      font-size: 0.9rem;
+      line-height: 1.8;
+    }
+
+    .m-lead strong {
+      color: #4a2f7d;
+    }
+
+    .m-major-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .m-major-card {
+      display: flex;
+      gap: 14px;
+      padding: 12px;
+      border: 1px solid rgba(203, 166, 108, 0.42);
+      border-radius: 18px;
+      background: rgba(255, 255, 255, 0.55);
+      transition: transform 160ms ease, border-color 160ms ease, background 160ms ease, box-shadow 160ms ease;
+      scroll-margin-top: 84px;
+    }
+
+    .m-major-card:hover {
+      border-color: rgba(201, 161, 95, 0.75);
+      background: rgba(255, 255, 255, 0.78);
+      box-shadow: 0 10px 22px rgba(60, 38, 98, 0.1);
+      transform: translateY(-2px);
+    }
+
+    .m-major-media {
+      position: relative;
+      flex: 0 0 78px;
+      align-self: center;
+    }
+
+    .m-major-media img {
+      display: block;
+      width: 78px;
+      height: 136px;
+      object-fit: cover;
+      border: 1px solid rgba(190, 155, 95, 0.65);
+      border-radius: 9px;
+      box-shadow: 0 8px 16px rgba(40, 24, 70, 0.24);
+    }
+
+    .m-num {
+      position: absolute;
+      top: 6px;
+      left: 6px;
+      display: grid;
+      min-width: 24px;
+      height: 24px;
+      padding: 0 5px;
+      place-items: center;
+      border: 1px solid rgba(246, 224, 168, 0.7);
+      border-radius: 999px;
+      color: #fbe9b8;
+      background: rgba(27, 20, 52, 0.86);
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 0.76rem;
+      font-weight: 700;
+      line-height: 1;
+      backdrop-filter: blur(4px);
+    }
+
+    .m-major-body {
+      display: flex;
+      min-width: 0;
+      flex: 1;
+      flex-direction: column;
+      justify-content: center;
+      gap: 7px;
+    }
+
+    .m-major-body h3 {
+      color: var(--ink-main);
+      font-family: "Songti SC", "STSong", "Noto Serif SC", "SimSun", serif;
+      font-size: 1.08rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      line-height: 1.35;
+    }
+
+    .m-major-body h3 small {
+      display: block;
+      margin-top: 2px;
+      color: #9b8fb0;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 0.68rem;
+      font-weight: 400;
+      letter-spacing: 0.08em;
+    }
+
+    .m-kw {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      font-size: 0.84rem;
+      line-height: 1.65;
+    }
+
+    .m-kw-label {
+      flex: none;
+      margin-top: 2px;
+      padding: 1px 8px;
+      border-radius: 999px;
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      line-height: 1.6;
+    }
+
+    .m-kw-up .m-kw-label {
+      color: #3f6b52;
+      background: rgba(142, 163, 148, 0.2);
+      border: 1px solid rgba(111, 136, 119, 0.36);
+    }
+
+    .m-kw-rev .m-kw-label {
+      color: #8a4f5f;
+      background: rgba(191, 131, 119, 0.16);
+      border: 1px solid rgba(191, 131, 119, 0.42);
+    }
+
+    .m-kw p {
+      color: var(--ink-body);
+    }
+
+    .m-suits {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .m-suit {
+      --suit-bg: #f6e3d3;
+      --suit-border: #d99a6c;
+      padding: 15px 16px;
+      border: 1px solid var(--suit-border);
+      border-radius: 18px;
+      background: linear-gradient(160deg, rgba(255, 255, 255, 0.65), var(--suit-bg));
+    }
+
+    .m-suit[data-suit="cups"] {
+      --suit-bg: #dfe8f8;
+      --suit-border: #8ba8da;
+    }
+
+    .m-suit[data-suit="swords"] {
+      --suit-bg: #eae3f4;
+      --suit-border: #a291c9;
+    }
+
+    .m-suit[data-suit="pentacles"] {
+      --suit-bg: #e6efdc;
+      --suit-border: #96b07e;
+    }
+
+    .m-suit-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .m-suit-head h3 {
+      color: var(--ink-main);
+      font-family: "Songti SC", "STSong", "Noto Serif SC", "SimSun", serif;
+      font-size: 1.12rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+    }
+
+    .m-elem {
+      padding: 2px 10px;
+      border-radius: 999px;
+      color: #4a3a68;
+      background: rgba(255, 255, 255, 0.7);
+      border: 1px solid rgba(255, 255, 255, 0.8);
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+    }
+
+    .m-suit p {
+      margin-top: 8px;
+      color: #4d4269;
+      font-size: 0.88rem;
+      line-height: 1.7;
+    }
+
+    .m-rules-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.12fr) minmax(0, 0.88fr);
+      gap: 14px;
+      margin-top: 16px;
+    }
+
+    .m-rule-box {
+      padding: 16px 18px;
+      border: 1px solid rgba(203, 166, 108, 0.42);
+      border-radius: 18px;
+      background: rgba(255, 255, 255, 0.52);
+    }
+
+    .m-rule-box h3 {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--ink-main);
+      font-family: "Songti SC", "STSong", "Noto Serif SC", "SimSun", serif;
+      font-size: 1.02rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+    }
+
+    .m-rule-box h3::before {
+      color: #c9974d;
+      font-size: 0.78em;
+      content: "✦";
+    }
+
+    .m-steps {
+      display: grid;
+      gap: 8px;
+      margin-top: 11px;
+    }
+
+    .m-step {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 0.88rem;
+      line-height: 1.6;
+    }
+
+    .m-step-key {
+      flex: none;
+      min-width: 58px;
+      padding: 2px 10px;
+      border: 1px solid rgba(120, 105, 200, 0.28);
+      border-radius: 999px;
+      color: #4a2f7d;
+      background: rgba(142, 128, 222, 0.12);
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-align: center;
+    }
+
+    .m-courts {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
+      margin-top: 11px;
+    }
+
+    .m-court {
+      padding: 9px 12px;
+      border: 1px solid rgba(203, 166, 108, 0.32);
+      border-radius: 12px;
+      background: rgba(255, 255, 255, 0.55);
+      font-size: 0.84rem;
+      line-height: 1.55;
+    }
+
+    .m-court strong {
+      color: #4a2f7d;
+    }
+
+    .m-examples {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+      margin-top: 16px;
+    }
+
+    .m-example {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 14px;
+      border: 1px solid rgba(120, 105, 200, 0.26);
+      border-radius: 18px;
+      background: linear-gradient(135deg, rgba(122, 105, 200, 0.12), rgba(255, 255, 255, 0.6));
+    }
+
+    .m-example img {
+      flex: none;
+      width: 62px;
+      height: 108px;
+      object-fit: cover;
+      border: 1px solid rgba(190, 155, 95, 0.65);
+      border-radius: 8px;
+      box-shadow: 0 8px 16px rgba(40, 24, 70, 0.24);
+    }
+
+    .m-example h3 {
+      color: var(--ink-main);
+      font-family: "Songti SC", "STSong", "Noto Serif SC", "SimSun", serif;
+      font-size: 1rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+    }
+
+    .m-example p {
+      margin-top: 5px;
+      color: #4d4269;
+      font-size: 0.86rem;
+      line-height: 1.7;
+    }
+
+    .m-formula {
+      display: inline-block;
+      margin-top: 7px;
+      padding: 2px 10px;
+      border-radius: 999px;
+      color: #5a4bb0;
+      background: rgba(98, 83, 184, 0.12);
+      font-size: 0.76rem;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+    }
+
+    .m-next {
+      margin-top: 16px;
+      padding: 16px 18px;
+      border: 1px dashed rgba(203, 166, 108, 0.6);
+      border-radius: 18px;
+      background: rgba(250, 242, 228, 0.72);
+      color: #4d4269;
+      font-size: 0.9rem;
+      line-height: 1.85;
+    }
+
+    .m-next strong {
+      color: var(--ink-main);
+    }
+
+    .m-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 12px;
+    }
+
+    .m-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 10px 22px;
+      border-radius: 999px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-decoration: none;
+      transition: transform 160ms ease, filter 160ms ease, box-shadow 160ms ease;
+    }
+
+    .m-btn:hover {
+      transform: translateY(-2px);
+    }
+
+    .m-btn-primary {
+      color: #fff;
+      background: linear-gradient(180deg, #928be8 0%, #7165cb 52%, #5e53ba 100%);
+      box-shadow: 0 10px 22px rgba(86, 70, 178, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.35);
+    }
+
+    .m-btn-ghost {
+      color: #5b49b5;
+      background: rgba(255, 255, 255, 0.72);
+      border: 1px solid rgba(120, 105, 200, 0.38);
+    }
+
+    .m-footer {
+      width: min(100%, 1220px);
+      margin: 0 auto;
+      padding: 26px 20px 0;
+      color: rgba(236, 224, 252, 0.72);
+      font-size: 0.78rem;
+      letter-spacing: 0.04em;
+      text-align: center;
+    }
+
+    .m-footer a {
+      color: #f0d795;
+      text-decoration: none;
+    }
+
+    .m-footer a:hover {
+      text-decoration: underline;
+    }
+
+    a:focus-visible,
+    summary:focus-visible {
+      outline: 3px solid rgba(226, 190, 120, 0.85);
+      outline-offset: 3px;
+    }
+
+    @media (max-width: 980px) {
+      .m-suits {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .m-rules-grid {
+        grid-template-columns: minmax(0, 1fr);
+      }
+    }
+
+    @media (max-width: 720px) {
+      .m-brand img {
+        width: 32px;
+        height: 32px;
+      }
+
+      .m-brand strong {
+        font-size: 0.98rem;
+      }
+
+      .m-brand > span > span {
+        display: none;
+      }
+
+      .m-nav a {
+        padding: 7px 10px;
+        font-size: 0.78rem;
+      }
+
+      .m-nav a.m-nav-home,
+      .m-nav a[href="#minor"] {
+        display: none;
+      }
+
+      .m-major-grid {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .m-examples {
+        grid-template-columns: minmax(0, 1fr);
+      }
+    }
+
+    @media (max-width: 400px) {
+      .m-brand {
+        gap: 7px;
+      }
+
+      .m-brand strong {
+        font-size: 0.88rem;
+        letter-spacing: 0.04em;
+      }
+
+      .m-nav {
+        gap: 4px;
+      }
+
+      .m-nav a {
+        padding: 6px 8px;
+        font-size: 0.74rem;
+      }
+    }
+
+    @media (max-width: 560px) {
+      .m-major-media {
+        flex-basis: 64px;
+      }
+
+      .m-major-media img {
+        width: 64px;
+        height: 112px;
+      }
+
+      .m-major-body h3 {
+        font-size: 1rem;
+      }
+
+      .m-kw {
+        font-size: 0.8rem;
+        gap: 6px;
+      }
+
+      .m-suits {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .m-courts {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .m-panel {
+        border-radius: 22px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      *,
+      *::before,
+      *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="m-topbar">
+    <div class="m-topbar-inner">
+      <a class="m-brand" href="./index.html">
+        <img src="./assets/home/logo.svg" alt="" width="38" height="38" />
+        <span>
+          <strong>午后发呆塔罗</strong>
+          <span>牌面解读 · 基础牌义速查</span>
+        </span>
+      </a>
+      <nav class="m-nav" aria-label="页面导航">
+        <a class="m-nav-home" href="./index.html">塔罗首页</a>
+        <a href="#major">大阿尔卡纳</a>
+        <a href="#minor">小阿尔卡纳规律</a>
+        <a class="m-nav-cta" href="./index.html?mode=destiny">开始占卜 →</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="m-hero">
+    <span class="m-eyebrow">✦ 牌面解读 · 关键词速查 ✦</span>
+    <h1>塔罗牌<em>基础牌义</em></h1>
+    <p>先从最基础的牌义讲起。正位 / 逆位用「/」分开，先记住关键词，再放回牌阵里结合位置理解。</p>
+    <div class="m-hero-chips">
+      <a href="#major">22 张大阿尔卡纳</a>
+      <a href="#minor">小阿尔卡纳的规律</a>
+      <a href="#suits">四个花色</a>
+      <a href="#numbers">数字含义</a>
+      <a href="#court">宫廷牌</a>
+      <a href="#examples">拆解举例</a>
+    </div>
+  </section>
+
+  <main class="m-main">
+    <section class="m-panel" id="major" aria-labelledby="majorTitle">
+      <div class="m-section-head">
+        <h2 id="majorTitle">大阿尔卡纳（22张）</h2>
+        <span class="m-count">正位 / 逆位</span>
+      </div>
+      <p class="m-lead">大牌代表人生的重大主题与转折。先看关键词建立第一印象，逆位不等于“坏”，它常常只是一个提醒。</p>
+
+      <div class="m-major-grid">
+        <article class="m-major-card" id="major-0">
+          <div class="m-major-media">
+            <img src="./assets/cards/thumbs/00-The-Fool.webp" alt="愚者牌面" width="78" height="136" loading="lazy" decoding="async" />
+            <span class="m-num">0</span>
+          </div>
+          <div class="m-major-body">
+            <h3>愚者<small>The Fool</small></h3>
+            <div class="m-kw m-kw-up"><span class="m-kw-label">正位</span><p>新开始、自由、冒险</p></div>
+            <div class="m-kw m-kw-rev"><span class="m-kw-label">逆位</span><p>鲁莽、犹豫不前</p></div>
+          </div>
+        </article>
+
+        <article class="m-major-card" id="major-1">
+          <div class="m-major-media">
+            <img src="./assets/cards/thumbs/01-The-Magician.webp" alt="魔术师牌面" width="78" height="136" loading="lazy" decoding="async" />
+            <span class="m-num">1</span>
+          </div>
+          <div class="m-major-body">
+            <h3>魔术师<small>The Magician</small></h3>
+            <div class="m-kw m-kw-up"><span class="m-kw-label">正位</span><p>创造力、行动力、资源齐备</p></div>
+            <div class="m-kw m-kw-rev"><span class="m-kw-label">逆位</span><p>欺骗、能力没发挥</p></div>
+          </div>
+        </article>
+
+        <article class="m-major-card" id="major-2">
+          <div class="m-major-media">
+            <img src="./assets/cards/thumbs/02-The-High-Priestess.webp" alt="女祭司牌面" width="78" height="136" loading="lazy" decoding="async" />
+            <span class="m-num">2</span>
+          </div>
+          <div class="m-major-body">
+            <h3>女祭司<small>The High Priestess</small></h3>
+            <div class="m-kw m-kw-up"><span class="m-kw-label">正位</span><p>直觉、内在智慧、未揭晓的秘密</p></div>
+            <div class="m-kw m-kw-rev"><span class="m-kw-label">逆位</span><p>忽视直觉、隐瞒</p></div>
+          </div>
+        </article>
+
+        <article class="m-major-card" id="major-3">
+          <div class="m-major-media">
+            <img src="./assets/cards/thumbs/03-The-Empress.webp" alt="皇后牌面" width="78" height="136" loading="lazy" decoding="async" />
+            <span class="m-num">3</span>
+          </div>
+          <div class="m-major-body">
+            <h3>皇后<small>The Empress</small></h3>
+            <div class="m-kw m-kw-up"><span class="m-kw-label">正位</span><p>丰盛、滋养、感性</p></div>
+            <div class="m-kw m-kw-rev"><span class="m-kw-label">逆位</span><p>过度付出、依赖</p></div>
+          </div>
+        </article>
+
+        <article class="m-major-card" id="major-4">
+          <div class="m-major-media">
+            <img src="./assets/cards/thumbs/04-The-Emperor.webp" alt="皇帝牌面" width="78" height="136" loading="lazy" decoding="async" />
+            <span class="m-num">4</span>
+          </div>
+          <div class="m-major-body">
+            <h3>皇帝<small>The Emperor</small></h3>
+            <div class="m-kw m-kw-up"><span class="m-kw-label">正位</span><p>秩序、权威、稳定</p></div>
+            <div class="m-kw m-kw-rev"><span class="m-kw-label">逆位</span><p>专制、僵化</p></div>
+          </div>
+        </article>
+
+        <article class="m-major-card" id="major-5">
+          <div class="m-major-media">
+            <img src="./assets/cards/thumbs/05-The-Hierophant.webp" alt="教皇牌面" width="78" height="136" loading="lazy" decoding="async" />
+            <span class="m-num">5</span>
+          </div>
+          <div class="m-major-body">
+            <h3>教皇<small>The Hierophant</small></h3>
+            <div class="m-kw m-kw-up"><span class="m-kw-label">正位</span><p>传统、指引、共同信念</p></div>
+            <div class="m-kw m-kw-rev"><span class="m-kw-label">逆位</span><p>打破常规、盲从</p></div>
+          </div>
+        </article>
+
+        <article class="m-major-card" id="major-6">
+          <div class="m-major-media">
+            <img src="./assets/cards/thumbs/06-The-Lovers.webp" alt="恋人牌面" width="78" height="136" loading="lazy" decoding="async" />
+            <span class="m-num">6</span>
+          </div>
+          <div class="m-major-body">
+            <h3>恋人<small>The Lovers</small></h3>
+            <div class="m-kw m-kw-up"><span class="m-kw-label">正位</span><p>爱、选择、价值观契合</p></div>
+            <div class="m-kw m-kw-rev"><span class="m-kw-label">逆位</span><p>失衡、选错</p></div>
+          </div>
+        </article>
+
+        <article class="m-major-card" id="major-7">
+          <div class="m-major-media">
+            <img src="./assets/cards/thumbs/07-The-Chariot.webp" alt="战车牌面" width="78" height="136" loading="lazy" decoding="async" />
+            <span class="m-num">7</span>
+          </div>
+          <div class="m-major-body">
+            <h3>战车<small>The Chariot</small></h3>
+            <div class="m-kw m-kw-up"><span class="m-kw-label">正位</span><p>意志、掌控、胜利</p></div>
+            <div class="m-kw m-kw-rev"><span class="m-kw-label">逆位</span><p>失控、方向不明</p></div>
+          </div>
+        </article>
+
+        <article class="m-major-card" id="major-8">
+          <div class="m-major-media">
+            <img src="./assets/cards/thumbs/08-Strength.webp" alt="力量牌面" width="78" height="136" loading="lazy" decoding="async" />
+            <span class="m-num">8</span>
+          </div>
+          <div class="m-major-body">
+            <h3>力量<small>Strength</small></h3>
+            <div class="m-kw m-kw-up"><span class="m-kw-label">正位</span><p>勇气、温柔的坚韧</p></div>
+            <div class="m-kw m-kw-rev"><span class="m-kw-label">逆位</span><p>自我怀疑、压抑</p></div>
+          </div>
+        </article>
+
+        <article class="m-major-card" id="major-9">
+          <div class="m-major-media">
+            <img src="./assets/cards/thumbs/09-The-Hermit.webp" alt="隐者牌面" width="78" height="136" loading="lazy" decoding="async" />
+            <span class="m-num">9</span>
+          </div>
+          <div class="m-major-body">
+            <h3>隐者<small>The Hermit</small></h3>
+            <div class="m-kw m-kw-up"><span class="m-kw-label">正位</span><p>独处、内省、寻找答案</p></div>
+            <div class="m-kw m-kw-rev"><span class="m-kw-label">逆位</span><p>孤立、逃避</p></div>
+          </div>
+        </article>
+
+        <article class="m-major-card" id="major-10">
+          <div class="m-major-media">
+            <img src="./assets/cards/thumbs/10-Wheel-of-Fortune.webp" alt="命运之轮牌面" width="78" height="136" loading="lazy" decoding="async" />
+            <span class="m-num">10</span>
+          </div>
+          <div class="m-major-body">
+            <h3>命运之轮<small>Wheel of Fortune</small></h3>
+            <div class="m-kw m-kw-up"><span class="m-kw-label">正位</span><p>转折、周期、机遇</p></div>
+            <div class="m-kw m-kw-rev"><span class="m-kw-label">逆位</span><p>停滞、抗拒变化</p></div>
+          </div>
+        </article>
+
+        <article class="m-major-card" id="major-11">
+          <div class="m-major-media">
+            <img src="./assets/cards/thumbs/11-Justice.webp" alt="正义牌面" width="78" height="136" loading="lazy" decoding="async" />
+            <span class="m-num">11</span>
+          </div>
+          <div class="m-major-body">
+            <h3>正义<small>Justice</small></h3>
+            <div class="m-kw m-kw-up"><span class="m-kw-label">正位</span><p>公平、因果、真相</p></div>
+            <div class="m-kw m-kw-rev"><span class="m-kw-label">逆位</span><p>不公、逃避责任</p></div>
+          </div>
+        </article>
+
+        <article class="m-major-card" id="major-12">
+          <div class="m-major-media">
+            <img src="./assets/cards/thumbs/12-The-Hanged-Man.webp" alt="倒吊人牌面" width="78" height="136" loading="lazy" decoding="async" />
+            <span class="m-num">12</span>
+          </div>
+          <div class="m-major-body">
+            <h3>倒吊人<small>The Hanged Man</small></h3>
+            <div class="m-kw m-kw-up"><span class="m-kw-label">正位</span><p>暂停、换角度、必要的牺牲</p></div>
+            <div class="m-kw m-kw-rev"><span class="m-kw-label">逆位</span><p>拖延、无谓牺牲</p></div>
+          </div>
+        </article>
+
+        <article class="m-major-card" id="major-13">
+          <div class="m-major-media">
+            <img src="./assets/cards/thumbs/13-Death.webp" alt="死神牌面" width="78" height="136" loading="lazy" decoding="async" />
+            <span class="m-num">13</span>
+          </div>
+          <div class="m-major-body">
+            <h3>死神<small>Death</small></h3>
+            <div class="m-kw m-kw-up"><span class="m-kw-label">正位</span><p>结束、转化、重生</p></div>
+            <div class="m-kw m-kw-rev"><span class="m-kw-label">逆位</span><p>抗拒结束、停滞</p></div>
+          </div>
+        </article>
+
+        <article class="m-major-card" id="major-14">
+          <div class="m-major-media">
+            <img src="./assets/cards/thumbs/14-Temperance.webp" alt="节制牌面" width="78" height="136" loading="lazy" decoding="async" />
+            <span class="m-num">14</span>
+          </div>
+          <div class="m-major-body">
+            <h3>节制<small>Temperance</small></h3>
+            <div class="m-kw m-kw-up"><span class="m-kw-label">正位</span><p>平衡、调和、耐心</p></div>
+            <div class="m-kw m-kw-rev"><span class="m-kw-label">逆位</span><p>失衡、过度</p></div>
+          </div>
+        </article>
+
+        <article class="m-major-card" id="major-15">
+          <div class="m-major-media">
+            <img src="./assets/cards/thumbs/15-The-Devil.webp" alt="恶魔牌面" width="78" height="136" loading="lazy" decoding="async" />
+            <span class="m-num">15</span>
+          </div>
+          <div class="m-major-body">
+            <h3>恶魔<small>The Devil</small></h3>
+            <div class="m-kw m-kw-up"><span class="m-kw-label">正位</span><p>束缚、欲望、依赖</p></div>
+            <div class="m-kw m-kw-rev"><span class="m-kw-label">逆位</span><p>挣脱、觉醒</p></div>
+          </div>
+        </article>
+
+        <article class="m-major-card" id="major-16">
+          <div class="m-major-media">
+            <img src="./assets/cards/thumbs/16-The-Tower.webp" alt="高塔牌面" width="78" height="136" loading="lazy" decoding="async" />
+            <span class="m-num">16</span>
+          </div>
+          <div class="m-major-body">
+            <h3>高塔<small>The Tower</small></h3>
+            <div class="m-kw m-kw-up"><span class="m-kw-label">正位</span><p>突变、崩塌、真相冲击</p></div>
+            <div class="m-kw m-kw-rev"><span class="m-kw-label">逆位</span><p>拖延崩塌、余波</p></div>
+          </div>
+        </article>
+
+        <article class="m-major-card" id="major-17">
+          <div class="m-major-media">
+            <img src="./assets/cards/thumbs/17-The-Star.webp" alt="星星牌面" width="78" height="136" loading="lazy" decoding="async" />
+            <span class="m-num">17</span>
+          </div>
+          <div class="m-major-body">
+            <h3>星星<small>The Star</small></h3>
+            <div class="m-kw m-kw-up"><span class="m-kw-label">正位</span><p>希望、治愈、灵感</p></div>
+            <div class="m-kw m-kw-rev"><span class="m-kw-label">逆位</span><p>失望、信心不足</p></div>
+          </div>
+        </article>
+
+        <article class="m-major-card" id="major-18">
+          <div class="m-major-media">
+            <img src="./assets/cards/thumbs/18-The-Moon.webp" alt="月亮牌面" width="78" height="136" loading="lazy" decoding="async" />
+            <span class="m-num">18</span>
+          </div>
+          <div class="m-major-body">
+            <h3>月亮<small>The Moon</small></h3>
+            <div class="m-kw m-kw-up"><span class="m-kw-label">正位</span><p>不安、幻象、潜意识</p></div>
+            <div class="m-kw m-kw-rev"><span class="m-kw-label">逆位</span><p>迷雾散去、恐惧缓解</p></div>
+          </div>
+        </article>
+
+        <article class="m-major-card" id="major-19">
+          <div class="m-major-media">
+            <img src="./assets/cards/thumbs/19-The-Sun.webp" alt="太阳牌面" width="78" height="136" loading="lazy" decoding="async" />
+            <span class="m-num">19</span>
+          </div>
+          <div class="m-major-body">
+            <h3>太阳<small>The Sun</small></h3>
+            <div class="m-kw m-kw-up"><span class="m-kw-label">正位</span><p>快乐、成功、活力</p></div>
+            <div class="m-kw m-kw-rev"><span class="m-kw-label">逆位</span><p>过度乐观、喜悦延迟</p></div>
+          </div>
+        </article>
+
+        <article class="m-major-card" id="major-20">
+          <div class="m-major-media">
+            <img src="./assets/cards/thumbs/20-Judgement.webp" alt="审判牌面" width="78" height="136" loading="lazy" decoding="async" />
+            <span class="m-num">20</span>
+          </div>
+          <div class="m-major-body">
+            <h3>审判<small>Judgement</small></h3>
+            <div class="m-kw m-kw-up"><span class="m-kw-label">正位</span><p>觉醒、召唤、重新评估</p></div>
+            <div class="m-kw m-kw-rev"><span class="m-kw-label">逆位</span><p>自我批判、拒绝反省</p></div>
+          </div>
+        </article>
+
+        <article class="m-major-card" id="major-21">
+          <div class="m-major-media">
+            <img src="./assets/cards/thumbs/21-The-World.webp" alt="世界牌面" width="78" height="136" loading="lazy" decoding="async" />
+            <span class="m-num">21</span>
+          </div>
+          <div class="m-major-body">
+            <h3>世界<small>The World</small></h3>
+            <div class="m-kw m-kw-up"><span class="m-kw-label">正位</span><p>圆满、完成、整合</p></div>
+            <div class="m-kw m-kw-rev"><span class="m-kw-label">逆位</span><p>未完成、差最后一步</p></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="m-panel" id="minor" aria-labelledby="minorTitle">
+      <div class="m-section-head">
+        <h2 id="minorTitle">小阿尔卡纳（56张）的规律</h2>
+        <span class="m-count">花色 + 数字</span>
+      </div>
+      <p class="m-lead"><strong>先看花色，再看数字，记住规律就不用死背 56 张。</strong></p>
+
+      <div class="m-suits" id="suits">
+        <article class="m-suit" data-suit="wands">
+          <div class="m-suit-head">
+            <h3>权杖</h3>
+            <span class="m-elem">火</span>
+          </div>
+          <p>行动、热情、事业、创造</p>
+        </article>
+        <article class="m-suit" data-suit="cups">
+          <div class="m-suit-head">
+            <h3>圣杯</h3>
+            <span class="m-elem">水</span>
+          </div>
+          <p>情感、关系、直觉</p>
+        </article>
+        <article class="m-suit" data-suit="swords">
+          <div class="m-suit-head">
+            <h3>宝剑</h3>
+            <span class="m-elem">风</span>
+          </div>
+          <p>思维、沟通、冲突、真相</p>
+        </article>
+        <article class="m-suit" data-suit="pentacles">
+          <div class="m-suit-head">
+            <h3>星币</h3>
+            <span class="m-elem">土</span>
+          </div>
+          <p>金钱、工作、身体、物质</p>
+        </article>
+      </div>
+
+      <div class="m-rules-grid">
+        <section class="m-rule-box" id="numbers" aria-labelledby="numbersTitle">
+          <h3 id="numbersTitle">数字含义（各花色通用）</h3>
+          <div class="m-steps">
+            <div class="m-step"><span class="m-step-key">王牌</span><span>新的开始、种子</span></div>
+            <div class="m-step"><span class="m-step-key">2 - 3</span><span>选择与合作、初步成长</span></div>
+            <div class="m-step"><span class="m-step-key">4 - 6</span><span>稳定、波动、过渡与调整</span></div>
+            <div class="m-step"><span class="m-step-key">7 - 9</span><span>考验、坚持、接近终点</span></div>
+            <div class="m-step"><span class="m-step-key">10</span><span>圆满或过度，一个周期结束</span></div>
+          </div>
+        </section>
+
+        <section class="m-rule-box" id="court" aria-labelledby="courtTitle">
+          <h3 id="courtTitle">宫廷牌（每个花色 4 张）</h3>
+          <div class="m-courts">
+            <div class="m-court"><strong>侍从</strong>：消息、学习、新手</div>
+            <div class="m-court"><strong>骑士</strong>：行动、追求、有点极端</div>
+            <div class="m-court"><strong>王后</strong>：内化、滋养、成熟的感受</div>
+            <div class="m-court"><strong>国王</strong>：掌控、权威、成熟的外化</div>
+          </div>
+        </section>
+      </div>
+
+      <div class="m-examples" id="examples">
+        <article class="m-example">
+          <img src="./assets/cards/thumbs/38-Cups-Three.webp" alt="圣杯三牌面" width="62" height="108" loading="lazy" decoding="async" />
+          <div>
+            <h3>举例：圣杯 3</h3>
+            <span class="m-formula">情感（圣杯）+ 合作与成长（3）</span>
+            <p>→ 朋友聚会、感情中的喜悦。</p>
+          </div>
+        </article>
+        <article class="m-example">
+          <img src="./assets/cards/thumbs/52-Swords-Three.webp" alt="宝剑三牌面" width="62" height="108" loading="lazy" decoding="async" />
+          <div>
+            <h3>举例：宝剑 3</h3>
+            <span class="m-formula">思维冲突（宝剑）+ 初步成长的阵痛（3）</span>
+            <p>→ 心碎、痛苦的真相。</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="m-next">
+        <strong>下一步可以选一个方向：</strong>把 56 张小牌逐张写出来，或者先深入讲 22 张大牌（含感情语境下的解读），后者最适合直接用到你的感情牌阵里。
+        <div class="m-actions">
+          <a class="m-btn m-btn-primary" href="./index.html?mode=destiny">去命运牌阵实践一下 →</a>
+          <a class="m-btn m-btn-ghost" href="./index.html">← 返回塔罗首页</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="m-footer">
+    <p>牌只是桌上的小纸条，陪你换个角度，不替你做决定。 · <a href="./index.html">午后发呆塔罗</a></p>
+  </footer>
+</body>
+</html>

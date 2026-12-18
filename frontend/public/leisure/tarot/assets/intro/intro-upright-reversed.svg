@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="920" viewBox="0 0 800 920" role="img" aria-labelledby="title desc">
+  <title id="title">烛光下的正位与逆位</title>
+  <desc id="desc">紫罗兰夜空里一束淡金烛光映着两张塔罗牌，一张端正明亮，另一张倒转并带着柔和的紫色光晕。</desc>
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#21122f"/>
+      <stop offset=".5" stop-color="#4a2c69"/>
+      <stop offset="1" stop-color="#291638"/>
+    </linearGradient>
+    <radialGradient id="candle3" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#fff4c1" stop-opacity=".95"/>
+      <stop offset=".38" stop-color="#e4bd6c" stop-opacity=".32"/>
+      <stop offset="1" stop-color="#e4bd6c" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="violet3" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#d8bbf0" stop-opacity=".65"/>
+      <stop offset="1" stop-color="#8961ad" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff2c8"/>
+      <stop offset=".48" stop-color="#d1a75f"/>
+      <stop offset="1" stop-color="#8a632f"/>
+    </linearGradient>
+    <linearGradient id="cream3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fffaf0"/>
+      <stop offset="1" stop-color="#e8d8ba"/>
+    </linearGradient>
+    <linearGradient id="dusk3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#c5a6dd"/>
+      <stop offset="1" stop-color="#68458c"/>
+    </linearGradient>
+    <filter id="shadow3" x="-40%" y="-30%" width="180%" height="170%">
+      <feDropShadow dx="0" dy="16" stdDeviation="18" flood-color="#10091a" flood-opacity=".5"/>
+    </filter>
+    <filter id="blur3" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="20"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="920" fill="url(#bg3)"/>
+  <circle cx="156" cy="244" r="210" fill="url(#candle3)" opacity=".62"/>
+  <circle cx="579" cy="512" r="230" fill="url(#violet3)" opacity=".7"/>
+
+  <g fill="#f9e8b4">
+    <circle cx="77" cy="102" r="3"/>
+    <circle cx="187" cy="68" r="2"/>
+    <circle cx="302" cy="118" r="2.5"/>
+    <circle cx="458" cy="75" r="2"/>
+    <circle cx="697" cy="104" r="3"/>
+    <circle cx="737" cy="243" r="2"/>
+    <circle cx="571" cy="184" r="2.5"/>
+    <circle cx="99" cy="424" r="2"/>
+    <circle cx="694" cy="801" r="2.5"/>
+    <circle cx="96" cy="743" r="2"/>
+  </g>
+  <g fill="none" stroke="#f4d794" stroke-linecap="round">
+    <path d="M111 161h16M119 153v16" opacity=".7"/>
+    <path d="M643 164h18M652 155v18" opacity=".72"/>
+    <path d="M493 132h12M499 126v12" opacity=".58"/>
+    <path d="M704 447h12M710 441v12" opacity=".55"/>
+  </g>
+
+  <path d="M298 190c-31 12-50 37-49 67-1 36 25 66 61 71 22 3 43-3 59-15-19 6-40 5-59-6-32-18-45-55-32-89 5-12 12-21 20-28z" fill="url(#gold3)" opacity=".8"/>
+
+  <g transform="translate(118 360)" filter="url(#shadow3)">
+    <circle cx="95" cy="44" r="98" fill="url(#candle3)" filter="url(#blur3)"/>
+    <path d="M95 14c-27 32-34 57-16 79 26-11 42-37 16-79z" fill="#ffd77f"/>
+    <path d="M95 38c-11 15-12 27-4 36 13-7 18-19 4-36z" fill="#fff9d8"/>
+    <rect x="65" y="91" width="60" height="185" rx="13" fill="url(#cream3)" stroke="#d1aa64" stroke-width="3"/>
+    <path d="M74 114h42" stroke="#d7b67a" stroke-width="3" stroke-linecap="round"/>
+    <path d="M43 290h104l22 27H21z" fill="url(#gold3)"/>
+    <ellipse cx="95" cy="326" rx="92" ry="16" fill="#1a0f27" opacity=".5"/>
+    <path d="M47 123c-8 13-8 26 0 38M143 123c8 13 8 26 0 38" fill="none" stroke="#d6b56e" stroke-width="3"/>
+  </g>
+
+  <g transform="translate(291 159)" filter="url(#shadow3)">
+    <rect width="236" height="404" rx="20" fill="url(#cream3)" stroke="url(#gold3)" stroke-width="9"/>
+    <rect x="21" y="23" width="194" height="358" rx="11" fill="none" stroke="#b68e52" stroke-width="2"/>
+    <circle cx="118" cy="138" r="62" fill="none" stroke="#9a6c3b" stroke-width="5"/>
+    <path d="M118 77l18 42 45 4-34 29 11 44-40-24-40 24 11-44-34-29 45-4z" fill="url(#gold3)"/>
+    <path d="M78 247c24-20 49-20 77 0M88 269c20-13 37-13 57 0M96 291c15-9 27-9 42 0" fill="none" stroke="#7f58a2" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="118" cy="351" r="8" fill="#d6b16a"/>
+  </g>
+
+  <g transform="translate(517 424) rotate(180 118 202)" filter="url(#shadow3)">
+    <rect width="236" height="404" rx="20" fill="url(#dusk3)" stroke="url(#gold3)" stroke-width="8" stroke-dasharray="14 7"/>
+    <rect x="21" y="23" width="194" height="358" rx="11" fill="none" stroke="#f0d99a" stroke-width="2" opacity=".8"/>
+    <circle cx="118" cy="143" r="60" fill="#2f1944" fill-opacity=".5" stroke="#f0d99a" stroke-width="4"/>
+    <path d="M118 86c-29 22-37 59-13 88 10-36 31-57 13-88zm0 0c29 22 37 59 13 88-10-36-31-57-13-88z" fill="#f3dfaa" opacity=".82"/>
+    <path d="M77 246c24 15 49 15 78 0M86 271c20 11 38 11 58 0" fill="none" stroke="#f0d99a" stroke-width="3" stroke-linecap="round" opacity=".75"/>
+    <path d="M118 327l9 19 21 3-15 14 4 21-19-11-19 11 4-21-15-14 21-3z" fill="#f0d99a" opacity=".72"/>
+  </g>
+
+  <g fill="none" stroke="#f0d38e" stroke-width="3" stroke-linecap="round" opacity=".7">
+    <path d="M385 617c40 20 82 14 124-18"/>
+    <path d="M486 579l24 19-26 15"/>
+    <path d="M642 685c-21 27-48 36-81 27"/>
+    <path d="M580 727l-21-16 25-13"/>
+  </g>
+
+  <ellipse cx="407" cy="846" rx="315" ry="42" fill="#160d21" opacity=".48" filter="url(#blur3)"/>
+</svg>

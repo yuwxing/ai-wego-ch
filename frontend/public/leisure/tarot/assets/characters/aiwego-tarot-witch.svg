@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="440" viewBox="0 0 360 440" role="img" aria-labelledby="title desc">
+  <title id="title">AI-Wego 塔罗女巫向导</title>
+  <desc id="desc">戴淡金新月尖帽、披紫罗兰斗篷、手托发光水晶球的固定塔罗女巫角色。</desc>
+  <defs>
+    <linearGradient id="hat" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4e316d"/>
+      <stop offset="1" stop-color="#20122e"/>
+    </linearGradient>
+    <linearGradient id="robe" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#543279"/>
+      <stop offset=".55" stop-color="#35204e"/>
+      <stop offset="1" stop-color="#1d112b"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff2c8"/>
+      <stop offset=".5" stop-color="#d3aa61"/>
+      <stop offset="1" stop-color="#8e662f"/>
+    </linearGradient>
+    <linearGradient id="hair" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6f438f"/>
+      <stop offset="1" stop-color="#2a173d"/>
+    </linearGradient>
+    <radialGradient id="orb" cx=".36" cy=".32" r=".7">
+      <stop offset="0" stop-color="#fff9e3"/>
+      <stop offset=".24" stop-color="#e1c1f1"/>
+      <stop offset=".68" stop-color="#8d64b2"/>
+      <stop offset="1" stop-color="#43275f"/>
+    </radialGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#fff2b8" stop-opacity=".8"/>
+      <stop offset="1" stop-color="#c89be6" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow" x="-35%" y="-30%" width="170%" height="175%">
+      <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#130b1d" flood-opacity=".42"/>
+    </filter>
+  </defs>
+
+  <ellipse cx="180" cy="416" rx="126" ry="18" fill="#160d21" opacity=".22"/>
+  <circle cx="292" cy="300" r="56" fill="url(#glow)" opacity=".8"/>
+
+  <g filter="url(#shadow)">
+    <path d="M64 397c19-104 49-181 90-230h52c42 50 74 127 91 230-73 31-161 31-233 0z" fill="url(#robe)" stroke="#c59d5c" stroke-width="3"/>
+    <path d="M111 397c8-81 19-145 35-190h69c18 47 29 110 36 190-46 16-93 16-140 0z" fill="#2b173e" opacity=".65"/>
+    <path d="M143 251c20 33 53 35 75 0" fill="none" stroke="url(#gold)" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="181" cy="265" r="10" fill="url(#gold)"/>
+    <path d="M180 259l3 7 8 1-6 5 2 8-7-5-7 5 2-8-6-5 8-1z" fill="#4c2c68"/>
+
+    <path d="M119 173c-22 59-26 116-15 169 20 19 45 22 68 10-14-61-12-115 5-164-20-1-40-6-58-15z" fill="url(#hair)" stroke="#b98f56" stroke-width="2"/>
+    <path d="M241 173c22 59 26 116 15 169-20 19-45 22-68 10 14-61 12-115-5-164 20-1 40-6 58-15z" fill="url(#hair)" stroke="#b98f56" stroke-width="2"/>
+
+    <ellipse cx="180" cy="151" rx="55" ry="63" fill="#deb893"/>
+    <path d="M125 145c8-49 47-76 91-50 19 11 32 29 39 56-37-15-78-23-130-6z" fill="url(#hair)"/>
+    <path d="M143 143c11 5 22 5 33 0M190 143c11 5 22 5 33 0" fill="none" stroke="#462a5c" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="160" cy="151" r="4" fill="#2b173b"/>
+    <circle cx="203" cy="151" r="4" fill="#2b173b"/>
+    <path d="M180 154l-4 13 9 1" fill="none" stroke="#b38163" stroke-width="3" stroke-linecap="round"/>
+    <path d="M166 181c10 8 21 8 31 0" fill="none" stroke="#9d5b71" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="139" cy="164" r="5" fill="#d990a0" opacity=".42"/>
+    <circle cx="221" cy="164" r="5" fill="#d990a0" opacity=".42"/>
+
+    <path d="M91 101c70-47 129-75 164-110 0 47 28 91 78 132-87 13-167 6-242-22z" fill="url(#hat)" stroke="url(#gold)" stroke-width="3"/>
+    <path d="M84 100c80 28 169 31 259 1 8 7 13 15 17 24-92 36-193 34-294-4 4-8 10-15 18-21z" fill="url(#gold)"/>
+    <path d="M226 43c16 4 28 13 36 27-19 0-35-7-48-21 4-3 8-5 12-6z" fill="#fff0ba"/>
+    <path d="M190 83c5-10 15-16 27-18-3 12-11 21-23 28-2-3-3-6-4-10z" fill="#d9b46d"/>
+    <path d="M136 84l7 14 16 2-12 11 4 16-15-9-14 9 4-16-12-11 16-2z" fill="#f1d58d"/>
+  </g>
+
+  <g transform="translate(260 268)" filter="url(#shadow)">
+    <path d="M0 53c11-17 23-17 35 0 15-18 32-18 48 0-2 14-11 24-26 29H27C13 77 4 67 0 53z" fill="#d5ae6b" stroke="#fff0bd" stroke-width="2"/>
+    <circle cx="42" cy="38" r="36" fill="url(#orb)" stroke="url(#gold)" stroke-width="3"/>
+    <circle cx="42" cy="38" r="28" fill="url(#glow)" opacity=".5"/>
+    <circle cx="29" cy="27" r="4" fill="#fff5ce"/>
+    <circle cx="54" cy="46" r="3" fill="#fff5ce"/>
+  </g>
+
+  <g fill="#f7dfa1">
+    <circle cx="45" cy="84" r="3"/>
+    <circle cx="70" cy="43" r="2"/>
+    <circle cx="321" cy="112" r="3"/>
+    <circle cx="338" cy="204" r="2"/>
+    <circle cx="36" cy="181" r="2"/>
+  </g>
+  <g fill="none" stroke="#f3d58d" stroke-linecap="round" stroke-width="2">
+    <path d="M320 52h14M327 45v14" opacity=".75"/>
+    <path d="M302 386h12M308 380v12" opacity=".68"/>
+  </g>
+</svg>
